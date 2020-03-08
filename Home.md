@@ -1,9 +1,9 @@
 # Mobile Assignment 1
 # Simple turn-based RPG battle
-___
+
 ## Objective
 Simply defeat all enemies to win.
-___
+
 ## Game Flow
 ### Party select
 Choose party by entering `add [class]`
